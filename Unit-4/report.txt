@@ -1,0 +1,18 @@
+========================================
+        SERVER LOG ANALYSIS REPORT
+========================================
+Total lines      : 24
+Total words      : 166
+Total characters : 1275
+
+Severity counts:
+  INFO    : 11
+  WARNING : 10
+  ERROR   : 3
+
+Top 5 most frequent words:
+  1. usage        9
+  2. disk         5
+  3. above        5
+  4. percent      5
+  5. memory       4

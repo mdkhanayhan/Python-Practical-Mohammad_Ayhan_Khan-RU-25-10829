@@ -1,0 +1,58 @@
+[
+    {
+        "ID": "1",
+        "Name": "Aarav Sharma",
+        "Branch": "CSE",
+        "Score": 78,
+        "Status": "Pass"
+    },
+    {
+        "ID": "3",
+        "Name": "Rohan Gupta",
+        "Branch": "CSE",
+        "Score": 88,
+        "Status": "Pass"
+    },
+    {
+        "ID": "4",
+        "Name": "Sneha Iyer",
+        "Branch": "CSE",
+        "Score": 92,
+        "Status": "Pass"
+    },
+    {
+        "ID": "6",
+        "Name": "Ananya Das",
+        "Branch": "ECE",
+        "Score": 67,
+        "Status": "Pass"
+    },
+    {
+        "ID": "7",
+        "Name": "Vivaan Nair",
+        "Branch": "ME",
+        "Score": 73,
+        "Status": "Pass"
+    },
+    {
+        "ID": "9",
+        "Name": "Arjun Reddy",
+        "Branch": "CSE",
+        "Score": 81,
+        "Status": "Pass"
+    },
+    {
+        "ID": "11",
+        "Name": "Dev Malhotra",
+        "Branch": "ECE",
+        "Score": 64,
+        "Status": "Pass"
+    },
+    {
+        "ID": "12",
+        "Name": "Tara Bose",
+        "Branch": "CSE",
+        "Score": 90,
+        "Status": "Pass"
+    }
+]
